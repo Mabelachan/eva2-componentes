@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1f2933;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.app-header h1 {
+  font-size: 1.4rem;
+  margin: 0 0 16px;
+}
+
+.app-nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #c5cdd6;
+  background: #fff;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+button.activo,
+button[type='submit'] {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+
+button.peligro {
+  background: #fff;
+  border-color: #dc2626;
+  color: #dc2626;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.vacio {
+  color: #6b7280;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.9rem;
+}
+
+input,
+textarea {
+  font: inherit;
+  padding: 8px;
+  border: 1px solid #c5cdd6;
+  border-radius: 6px;
+}
+
+.sr-error {
+  color: #dc2626;
+  font-size: 0.8rem;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.lista li {
+  border-top: 1px solid #e5e7eb;
+  padding: 12px 0;
+}
+
+.lista h3,
+.lista p {
+  margin: 0 0 6px;
+}

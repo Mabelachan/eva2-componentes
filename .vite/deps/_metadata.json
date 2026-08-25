@@ -1,0 +1,31 @@
+{
+  "hash": "a5f07611",
+  "configHash": "38e26ad8",
+  "lockfileHash": "b30a8594",
+  "browserHash": "bdc10035",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "4c46e15c",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "d8d54f80",
+      "needsInterop": true
+    },
+    "simple-react-validator": {
+      "src": "../../node_modules/simple-react-validator/dist/simple-react-validator.min.js",
+      "file": "simple-react-validator.js",
+      "fileHash": "c403d911",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-V2DTN2PE": {
+      "file": "chunk-V2DTN2PE.js"
+    }
+  }
+}
